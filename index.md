@@ -10,17 +10,18 @@ Welcome to the official legal documentation page for **AG Scanner** (Photo Resiz
 
 **AG Scanner** is an independent, local-first Android utility for **personal, household, or educational, non-commercial** document, photo, PDF, signature-image, QR/barcode, and bookmark tasks for users aged **18 and above**.
 
-- **No accounts, ads, or developer servers:** Your files, scans, and notes stay on your device. Release v1.0 has no cloud storage, document uploads, analytics, crash-reporting SDKs, or ad SDKs.
+- **No accounts, ads, or developer servers:** Your files, scans, and notes stay on your device. Release v1.1 has no cloud storage, document uploads, analytics, crash-reporting SDKs, or ad SDKs.
 - **Not a government, financial, UPI, or legal-signature app:** AG Scanner is not affiliated with any government agency, exam board, bank, UPI/payment provider, or tax authority, and *Photo Seal*, *Draw Signature*, *Sign & Stamp PDF*, and *PDF Lock* carry **no legal validity**.
-- **Network & optional local sharing:** When online, the App makes an anonymous check (at most once every 24 hours) to the signed static `app-config.json` below for app status, updates, and policy versions (GitHub Pages' CDN logs the connecting IP like any website). Optional *Share to Laptop* transfers selected files strictly over your local Wi-Fi/hotspot using plain unencrypted HTTP.
+- **Network & optional local sharing:** When online, the App makes an anonymous check (at most once every 24 hours) to the signed static `app-config.json` below for app status, updates, and policy versions (GitHub Pages' CDN logs the connecting IP like any website). Optional screen-only *Share to Laptop* transfers selected files strictly over your local Wi-Fi/hotspot using plain unencrypted HTTP.
 
 ---
 
 ## Documents
 
-- **[Privacy Policy (v1.0)](https://serviish.github.io/ag-scanner-legal/PRIVACY_POLICY.html)** — How AG Scanner handles local data, permissions, caches, Photo Seal keys, backups, the anonymous `app-config.json` check, Play Data Safety summary, DPDP Act 2023 & global scope, retention, and support inquiries.
-- **[Terms and Conditions (v1.0)](https://serviish.github.io/ag-scanner-legal/TERMS_AND_CONDITIONS.html)** — Eligibility (18+ only), independent utility disclaimers, license terms, lawful-order/no-recovery notes, remote status/read-only terms, export compliance, acceptable use, warranties, liability limitations, governing law, and grievance contact.
-- **[Data Deletion Instructions](https://serviish.github.io/ag-scanner-legal/DATA_DELETION.html)** — Step-by-step guide to deleting records, caches, the last-printed file, exported files, all app-private data, or voluntary support emails (no user accounts or cloud databases in v1.0).
+- **[Privacy Policy (v2.0)](https://serviish.github.io/ag-scanner-legal/PRIVACY_POLICY.html)** — How AG Scanner handles local data, permissions, caches, Photo Seal keys, backups, the anonymous `app-config.json` check, Play Data Safety summary, DPDP Act 2023 & global scope, retention, and support inquiries.
+- **[Terms and Conditions (v2.0)](https://serviish.github.io/ag-scanner-legal/TERMS_AND_CONDITIONS.html)** — Eligibility (18+ only), independent utility disclaimers, license terms, lawful-order/no-recovery notes, remote status/read-only terms, export compliance, acceptable use, warranties, liability limitations, governing law, and grievance contact.
+- **[Data Deletion Instructions](https://serviish.github.io/ag-scanner-legal/DATA_DELETION.html)** — Step-by-step guide to deleting records, caches, the last-printed file, exported files, all app-private data, or voluntary support emails (no user accounts or cloud databases in v1.1).
+- **[Release Notes](https://serviish.github.io/ag-scanner-legal/RELEASES.html)** — App version history and release notes for AG Scanner.
 
 ---
 
@@ -30,10 +31,10 @@ Welcome to the official legal documentation page for **AG Scanner** (Photo Resiz
 | --- | --- |
 | **Application Name** | AG Scanner (Photo Resize, Scan & PDF) |
 | **Android Package ID** | `dev.aashishgahlawat.scanner` |
-| **Developer / Grievance Officer** | Ashish |
-| **Policy & Terms Version** | 1.0 (Last Updated December 30, 2026) |
+| **Developer / Data Fiduciary / Grievance Officer** | Ashish |
+| **Policy & Terms Version** | 2.0 (Effective & Last Updated December 31, 2026) |
 | **Audience** | Strictly **18+ only** |
-| **Developer Backend / Ads** | No user accounts, cloud storage, or ads in v1.0 (local-first; anonymous ≤1x/24h signed `app-config.json` check on GitHub Pages; optional local plain-HTTP *Share to Laptop*) |
+| **Developer Backend / Ads** | No user accounts, cloud storage, or ads in v1.1 (local-first; anonymous ≤1x/24h signed `app-config.json` check on GitHub Pages; optional screen-only local plain-HTTP *Share to Laptop*) |
 | **Signed Status File** | [`app-config.json`](https://serviish.github.io/ag-scanner-legal/app-config.json) (ECDSA P-256 signed static config) |
 | **Grievance / Support Email** | `serviishofficial@gmail.com` |
 | **Grievance SLA** | Acknowledgement within **24 hours**; resolution within **15 days** |
@@ -41,11 +42,11 @@ Welcome to the official legal documentation page for **AG Scanner** (Photo Resiz
 
 ---
 
-## Play Data Safety Summary (Release v1.0)
+## Play Data Safety Summary (Release v1.1)
 
-| Question | AG Scanner v1.0 |
+| Question | AG Scanner v1.1 |
 | :--- | :--- |
-| **Data Collected** | **None by the App*** — no accounts, document uploads, analytics, or telemetry SDKs bundled in v1.0. |
+| **Data Collected** | **None by the App*** — no accounts, document uploads, analytics, or telemetry SDKs bundled in v1.1. |
 | **Data Shared** | **None by the App*** — no user data sold or shared with third parties by the App. |
 | **Encrypted in Transit** | **Yes (HTTPS)** for the anonymous `app-config.json` check.* |
 

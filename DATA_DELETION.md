@@ -2,26 +2,29 @@
 
 **App Name:** AG Scanner (`dev.aashishgahlawat.scanner`)  
 **Developer / Grievance Officer:** Ashish  
-**Applies to:** Release v1.0 (Local-First)  
-**Last Updated:** December 30, 2026  
+**Applies to:** Release v1.1 (Local-First)  
+**Last Updated:** December 31, 2026  
 
-> **No User Accounts or Cloud Databases:** AG Scanner v1.0 has **no user accounts, no sign-in, no cloud storage, and no developer-managed databases**. Because your files, scans, notes, and settings stay strictly on your device, you can delete them immediately yourself using the steps below.
+> **No User Accounts or Cloud Databases:** AG Scanner v1.1 has **no user accounts, no sign-in, no cloud storage, and no developer-managed databases**. Because your files, scans, notes, and settings stay strictly on your device, you can delete them immediately yourself using the steps below.
 
-> **Related Documents:** [Legal & Privacy Hub](https://serviish.github.io/ag-scanner-legal/) · [Privacy Policy (v1.0)](https://serviish.github.io/ag-scanner-legal/PRIVACY_POLICY.html) · [Terms and Conditions (v1.0)](https://serviish.github.io/ag-scanner-legal/TERMS_AND_CONDITIONS.html)
+> **Related Documents:** [Legal & Privacy Hub](https://serviish.github.io/ag-scanner-legal/) · [Privacy Policy (v2.0)](https://serviish.github.io/ag-scanner-legal/PRIVACY_POLICY.html) · [Terms and Conditions (v2.0)](https://serviish.github.io/ag-scanner-legal/TERMS_AND_CONDITIONS.html)
 
 ---
 
-## Quick Summary
+## Quick Summary (Deleted, Kept & Retention Periods)
 
-| Data Type | Where It Is Stored | How to Delete It |
-| :--- | :--- | :--- |
-| **Individual scans, files, forms, notes, Saved People, presets, signatures, fonts, Saved Links, Book Viewer links** | On your device (app-private database & folders) | Delete individual items inside the App |
-| **Temporary cache & expired Temporary Camera photos** | On your device (app cache & `temp_media`) | *More → Device → Clear app temporary files* |
-| **Resumable last-printed file (`last_print`)** | On your device (app-private `last_print` folder) | Clear from the Print screen, print another job, or clear app storage / uninstall |
-| **All app-private data, preferences & Photo Seal key** | On your device (app-private storage & Android Keystore) | **Android Settings → Apps → AG Scanner → Storage → Clear storage**, or uninstall the App |
-| **Exported files & local `.zip` backups** | User-chosen folders (`Pictures/AGScanner`, `Documents/AGScanner`, `Downloads`, etc.) | Delete manually via your device's **Files** or **Gallery** app |
-| **Support or grievance emails** | Email inbox (`serviishofficial@gmail.com`) | Email `serviishofficial@gmail.com` to request deletion |
-| **Developer-hosted account / cloud data** | **None in v1.0** | Not applicable (no accounts or cloud storage) |
+| Data Type | Where It Is Stored | How It Is Deleted | Retention Period |
+| :--- | :--- | :--- | :--- |
+| **Individual scans, files, forms, notes, Saved People, presets, signatures, fonts, Saved Links, Book Viewer links** | On your device (app-private database & folders) | Delete individual items inside the App | Kept on your device until you delete it |
+| **Cached `app-config.json` status, revision & policy acceptance state** | On your device only (non-personal metadata) | **Clear storage** or **Uninstall** | Kept locally until overwritten or cleared |
+| **Temporary cache & expired Temporary Camera photos** | On your device (app cache & `temp_media`) | *More → Device → Clear app temporary files* | Temporary (expired media pruned on cleanup; crash/force-kill leftovers stay until cleared) |
+| **Resumable last-printed file (`last_print`)** | On your device (app-private `last_print` folder) | Clear from the Print screen, print another job, or clear app storage / uninstall | Kept until overwritten, cleared, or uninstalled |
+| **All app-private data, preferences & Photo Seal key** | On your device (app-private storage & Android Keystore) | **Android Settings → Apps → AG Scanner → Storage → Clear storage**, or uninstall the App | Kept on your device until cleared or uninstalled |
+| **Exported files & local `.zip` backups** | User-chosen folders (`Pictures/AGScanner`, `Documents/AGScanner`, `Downloads`, etc.) | Delete manually via your device's **Files** or **Gallery** app | Controlled solely by you |
+| **Anonymous `app-config.json` HTTP request logs (IP address)** | GitHub Pages CDN (no personal app data, files, or device IDs sent) | Not stored by developer; cannot be deleted by developer; governed by [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) | Per GitHub's standard CDN log retention |
+| **Android OS & Google Play diagnostics** | Managed independently by Android OS / Google Play per device settings | Not stored by developer; cannot be deleted by developer; governed by [Google's Privacy Policy](https://policies.google.com/privacy) | Per Google's retention policies |
+| **Support or grievance emails** | Email inbox (`serviishofficial@gmail.com`) | Email `serviishofficial@gmail.com` to request deletion | Retained only as long as needed to resolve your request (or as required by applicable law) |
+| **Developer-hosted account / cloud data** | **None in v1.1** | Not applicable (no accounts or cloud storage) | None |
 
 ---
 
@@ -37,7 +40,7 @@ You can remove individual records at any time directly inside AG Scanner:
 2. Go to **More → Device** (*Storage & Device Info*).
 3. Tap **Clear app temporary files**.
 
-This removes cached capture/processing/staging files (such as temporary camera captures, editor intermediates, PDF/ZIP working files, share staging files, and print render cache) and prunes expired Temporary Camera photos. It does **not** delete saved scans, Tracker forms or files, presets, custom fonts, signatures, Saved Links, or the resumable last-printed file.
+This removes cached capture/processing/staging files (such as temporary camera captures, editor intermediates, PDF/ZIP working files, share staging files, and print render cache) and prunes expired Temporary Camera photos. If the App crashes or is force-killed mid-operation, temporary working files may remain in private app cache until you run this cleanup or clear app storage. It does **not** delete saved scans, Tracker forms or files, presets, custom fonts, signatures, Saved Links, or the resumable last-printed file.
 
 ---
 
@@ -61,7 +64,7 @@ To permanently erase **all** app-private data from your device (the local Room d
 
 **Automatic OS Backups Disabled:** AG Scanner disables Android cloud backups and Android 12+ device-to-device transfers of app-private data (`android:allowBackup="false"`, `dataExtractionRules`, and `fullBackupContent`), so clearing storage or uninstalling removes app-private data without leaving developer-managed or OS-managed app-data backups behind.
 
-**Withdrawing Consent:** Because v1.0 operates locally without developer servers, clearing app storage or uninstalling the App withdraws consent and stops any further local processing immediately.
+**Withdrawing Consent:** Because v1.1 operates locally without developer servers, clearing app storage or uninstalling the App withdraws consent and stops any further local processing immediately.
 
 ---
 
@@ -74,10 +77,10 @@ Clearing storage or uninstalling the App does **not** remove files you manually 
 ---
 
 ## 6. Network Transfers, CDN Logs & Third-Party Scope
-- **No developer server deletion needed:** AG Scanner v1.0 sends no documents, personal data, accounts, or device identifiers to developer servers.
-- **Anonymous `app-config.json` check:** When online, the App fetches a static signed config file from GitHub Pages (at most once every 24 hours). GitHub Pages' CDN logs standard HTTP metadata (such as the connecting IP address) independently under the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+- **No developer server deletion needed:** AG Scanner v1.1 sends no documents, personal data, accounts, or device identifiers to developer servers.
+- **Anonymous `app-config.json` check:** When online, the App fetches a static signed config file from GitHub Pages (at most once every 24 hours). GitHub Pages' CDN logs standard HTTP metadata (such as the connecting IP address) independently under the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Because the developer does not receive, store, or have access to these logs, **we cannot delete them on your behalf**.
 - **Local Wi-Fi sharing (*Share to Laptop*) & Share Sheet:** Files already downloaded, cached, buffered, or saved on a receiving device, browser, or third-party app selected in Android's Share Sheet must be deleted directly on that device or in that app.
-- **Android OS, Google Play & External Services:** Platform diagnostics (such as system crash/ANR reports per your device settings), OEM print services, and external browsers opened via Saved Links or scanned URLs are governed by their own policies (see the [Google Privacy Policy](https://policies.google.com/privacy)).
+- **Android OS, Google Play & External Services:** Platform diagnostics (such as system crash/ANR reports per your device settings), OEM print services, and external browsers opened via Saved Links or scanned URLs operate independently outside AG Scanner and are governed by their own policies (see the [Google Privacy Policy](https://policies.google.com/privacy)). Because the developer does not receive, store, or have access to these diagnostics, **we cannot delete them on your behalf**.
 
 ---
 
