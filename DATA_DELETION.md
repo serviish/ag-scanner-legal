@@ -2,12 +2,12 @@
 
 **App Name:** AG Scanner (`dev.aashishgahlawat.scanner`)  
 **Developer / Grievance Officer:** Ashish  
-**Applies to:** Release v1.1 (Local-First)  
+**Applies to:** Current Local-First Release  
 **Last Updated:** December 31, 2026  
 
-> **No User Accounts or Cloud Databases:** AG Scanner v1.1 has **no user accounts, no sign-in, no cloud storage, and no developer-managed databases**. Because your files, scans, notes, and settings stay strictly on your device, you can delete them immediately yourself using the steps below.
+> **No User Accounts or Cloud Databases:** AG Scanner has **no user accounts, no sign-in, no cloud storage, and no developer-managed databases** in this local-first release. Because your files, scans, notes, and settings stay strictly on your device, you can delete them immediately yourself using the steps below.
 
-> **Related Documents:** [Legal & Privacy Hub](https://serviish.github.io/ag-scanner-legal/) · [Privacy Policy (v2.0)](https://serviish.github.io/ag-scanner-legal/PRIVACY_POLICY.html) · [Terms and Conditions (v2.0)](https://serviish.github.io/ag-scanner-legal/TERMS_AND_CONDITIONS.html)
+> **Related Documents:** [Legal & Privacy Hub](https://serviish.github.io/ag-scanner-legal/) · [Privacy Policy (v2.1)](https://serviish.github.io/ag-scanner-legal/PRIVACY_POLICY.html) · [Terms and Conditions (v2.1)](https://serviish.github.io/ag-scanner-legal/TERMS_AND_CONDITIONS.html)
 
 ---
 
@@ -24,7 +24,7 @@
 | **Anonymous `app-config.json` HTTP request logs (IP address)** | GitHub Pages CDN (no personal app data, files, or device IDs sent) | Not stored by developer; cannot be deleted by developer; governed by [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) | Per GitHub's standard CDN log retention |
 | **Android OS & Google Play diagnostics** | Managed independently by Android OS / Google Play per device settings | Not stored by developer; cannot be deleted by developer; governed by [Google's Privacy Policy](https://policies.google.com/privacy) | Per Google's retention policies |
 | **Support or grievance emails** | Email inbox (`serviishofficial@gmail.com`) | Email `serviishofficial@gmail.com` to request deletion | Retained only as long as needed to resolve your request (or as required by applicable law) |
-| **Developer-hosted account / cloud data** | **None in v1.1** | Not applicable (no accounts or cloud storage) | None |
+| **Developer-hosted account / cloud data** | **None** | Not applicable (no accounts or cloud storage) | None |
 
 ---
 
@@ -64,7 +64,7 @@ To permanently erase **all** app-private data from your device (the local Room d
 
 **Automatic OS Backups Disabled:** AG Scanner disables Android cloud backups and Android 12+ device-to-device transfers of app-private data (`android:allowBackup="false"`, `dataExtractionRules`, and `fullBackupContent`), so clearing storage or uninstalling removes app-private data without leaving developer-managed or OS-managed app-data backups behind.
 
-**Withdrawing Consent:** Because v1.1 operates locally without developer servers, clearing app storage or uninstalling the App withdraws consent and stops any further local processing immediately.
+**Withdrawing Consent:** Because this release operates locally without developer servers, clearing app storage or uninstalling the App withdraws consent and stops any further local processing immediately.
 
 ---
 
@@ -77,7 +77,7 @@ Clearing storage or uninstalling the App does **not** remove files you manually 
 ---
 
 ## 6. Network Transfers, CDN Logs & Third-Party Scope
-- **No developer server deletion needed:** AG Scanner v1.1 sends no documents, personal data, accounts, or device identifiers to developer servers.
+- **No developer server deletion needed:** AG Scanner sends no documents, personal data, accounts, or device identifiers to developer servers in this release.
 - **Anonymous `app-config.json` check:** When online, the App fetches a static signed config file from GitHub Pages (at most once every 24 hours). GitHub Pages' CDN logs standard HTTP metadata (such as the connecting IP address) independently under the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Because the developer does not receive, store, or have access to these logs, **we cannot delete them on your behalf**.
 - **Local Wi-Fi sharing (*Share to Laptop*) & Share Sheet:** Files already downloaded, cached, buffered, or saved on a receiving device, browser, or third-party app selected in Android's Share Sheet must be deleted directly on that device or in that app.
 - **Android OS, Google Play & External Services:** Platform diagnostics (such as system crash/ANR reports per your device settings), OEM print services, and external browsers opened via Saved Links or scanned URLs operate independently outside AG Scanner and are governed by their own policies (see the [Google Privacy Policy](https://policies.google.com/privacy)). Because the developer does not receive, store, or have access to these diagnostics, **we cannot delete them on your behalf**.
