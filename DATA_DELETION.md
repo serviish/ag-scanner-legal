@@ -3,11 +3,11 @@
 **App Name:** AG Scanner (`dev.aashishgahlawat.scanner`)  
 **Developer / Grievance Officer:** Ashish  
 **Applies to:** Current Local-First Release  
-**Last Updated:** December 31, 2026  
+**Last Updated:** January 1, 2027
 
 > **No User Accounts or Cloud Databases:** AG Scanner has **no user accounts, no sign-in, no cloud storage, and no developer-managed databases** in this local-first release. Because your files, scans, notes, and settings stay strictly on your device, you can delete them immediately yourself using the steps below.
 
-> **Related Documents:** [Legal & Privacy Hub](https://serviish.github.io/ag-scanner-legal/) · [Privacy Policy (v2.1)](https://serviish.github.io/ag-scanner-legal/PRIVACY_POLICY.html) · [Terms and Conditions (v2.1)](https://serviish.github.io/ag-scanner-legal/TERMS_AND_CONDITIONS.html)
+> **Related Documents:** [Legal & Privacy Hub](https://serviish.github.io/ag-scanner-legal/) · [Privacy Policy (v2.2)](https://serviish.github.io/ag-scanner-legal/PRIVACY_POLICY.html) · [Terms and Conditions (v2.2)](https://serviish.github.io/ag-scanner-legal/TERMS_AND_CONDITIONS.html)
 
 ---
 
@@ -97,4 +97,4 @@ To request deletion of your email correspondence:
 - **Note:** This request applies only to email correspondence you sent to `serviishofficial@gmail.com`. We cannot access, view, decrypt, or delete local files or password-encrypted backups stored on your device.
 
 ---
-© 2026 Ashish. All rights reserved.
+© 2026-2027 Ashish. All rights reserved.

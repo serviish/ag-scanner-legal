@@ -18,8 +18,8 @@ Welcome to the official legal documentation page for **AG Scanner** (Photo Resiz
 
 ## Documents
 
-- **[Privacy Policy (v2.1)](https://serviish.github.io/ag-scanner-legal/PRIVACY_POLICY.html)** — How AG Scanner handles local data, permissions, caches, Photo Seal keys, backups, the anonymous `app-config.json` check, Play Data Safety summary, DPDP Act 2023 & global scope, retention, and support inquiries.
-- **[Terms and Conditions (v2.1)](https://serviish.github.io/ag-scanner-legal/TERMS_AND_CONDITIONS.html)** — Eligibility (18+ only), independent utility disclaimers, license terms, lawful-order/no-recovery notes, remote status/read-only terms, export compliance, acceptable use, warranties, liability limitations, governing law, and grievance contact.
+- **[Privacy Policy (v2.2)](https://serviish.github.io/ag-scanner-legal/PRIVACY_POLICY.html)** — How AG Scanner handles local data, permissions, caches, Photo Seal keys, backups, the anonymous `app-config.json` check, Play Data Safety summary, DPDP Act 2023 & global scope, retention, and support inquiries.
+- **[Terms and Conditions (v2.2)](https://serviish.github.io/ag-scanner-legal/TERMS_AND_CONDITIONS.html)** — Eligibility (18+ only), independent utility disclaimers, license terms, lawful-order/no-recovery notes, remote status/read-only terms, export compliance, acceptable use, warranties, liability limitations, governing law, and grievance contact.
 - **[Data Deletion Instructions](https://serviish.github.io/ag-scanner-legal/DATA_DELETION.html)** — Step-by-step guide to deleting records, caches, the last-printed file, exported files, all app-private data, or voluntary support emails (no user accounts or cloud databases).
 - **[Release Notes](https://serviish.github.io/ag-scanner-legal/RELEASES.html)** — App version history and release notes for AG Scanner.
 
@@ -32,7 +32,7 @@ Welcome to the official legal documentation page for **AG Scanner** (Photo Resiz
 | **Application Name** | AG Scanner (Photo Resize, Scan & PDF) |
 | **Android Package ID** | `dev.aashishgahlawat.scanner` |
 | **Developer / Data Fiduciary / Grievance Officer** | Ashish |
-| **Policy & Terms Version** | 2.1 (Effective & Last Updated December 31, 2026) |
+| **Policy & Terms Version** | 2.2 (Effective & Last Updated January 1, 2027) |
 | **Audience** | Strictly **18+ only** |
 | **Developer Backend / Ads** | No user accounts, cloud storage, or ads in this local-first release (anonymous ≤1x/24h signed `app-config.json` check on GitHub Pages; optional screen-only local plain-HTTP *Share to Laptop*) |
 | **Signed Status File** | [`app-config.json`](https://serviish.github.io/ag-scanner-legal/app-config.json) (ECDSA P-256 signed static config) |
@@ -64,4 +64,4 @@ AG Scanner has **no developer-managed user accounts or cloud databases**:
 For full step-by-step instructions (including local backups, third-party scope, and support email deletion), see **[Data Deletion Instructions](https://serviish.github.io/ag-scanner-legal/DATA_DELETION.html)**.
 
 ---
-© 2026 Ashish. All rights reserved.
+© 2026-2027 Ashish. All rights reserved.
